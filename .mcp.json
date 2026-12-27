@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "render": {
+      "type": "http",
+      "url": "https://mcp.render.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${RENDER_API_KEY}"
+      },
+      "tools": [
+        "list_workspaces",
+        "select_workspace",
+        "get_selected_workspace",
+        "list_services",
+        "get_service",
+        "list_deploys",
+        "get_deploy",
+        "list_logs",
+        "list_log_label_values",
+        "get_metrics"
+      ]
+    }
+  }
+}
